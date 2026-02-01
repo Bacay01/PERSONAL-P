@@ -1,0 +1,144 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+/* NAVBAR */
+
+.navbar{
+    background-color: navy;
+    color: white;
+    padding: 15px 40px ;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar ul{
+    display: flex;
+    list-style: none;
+gap: 20px;
+}
+.navbar a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    
+}
+/* hero */
+.div1{
+    background-color: rgb(4, 4, 39);
+    color: white;
+    padding: 60px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+
+}
+.div2 {
+    50%
+}
+.div2 h1{
+    padding-bottom: 15px; 
+    font-size: 40px;
+}
+.div2 p{
+    padding-bottom: 15px;
+    font-size: 10px;
+
+}
+div button{
+    border: none;
+    background-color: rgb(16, 16, 159);
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 8px 18px;
+    border-radius: 8px;
+
+}
+
+.div1 img{
+    width: 250px;
+    padding-right: 40px;
+}
+/* secton1 */
+section{
+    padding: 60px 40px;
+}
+h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+/* skills */
+.skill-1 {
+    
+}
+.skill-1 h1 {
+    text-align: center;
+    
+}
+.skill-2 {
+    display: flex;
+    font-size: 20px;
+    justify-content: space-between;
+    font-weight: bold;
+    color: rgb(14, 14, 133);
+
+
+}
+/* PERSONL PROJECT */
+.pro-1{
+    justify-content: center;
+
+}
+.pro-2{
+    border: 1px solid#ddd;
+    padding: 20px;
+    width: 250px;
+    border-radius: 8px;
+    justify-self: center;
+    background-color: whitesmoke;
+}
+.pro-2 button{
+    margin: 20px 40px;
+    cursor: pointer;
+    
+}
+.pro-2 h3{
+    justify-self: center;
+    padding: 10px ;
+}
+
+.inp {
+    justify-self: center;
+    padding: 20px;
+    max-width: 400px;
+}
+.inp input {
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    width: 100%;
+    padding: 10px;
+
+
+}
+.inp textarea{
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    width: 100%;
+    padding: 10px;
+
+
+}
+.inp button{
+    width: 27%;
+    cursor: pointer;
+    padding: 10px;
+    margin-left: 73%;    
+
+}
